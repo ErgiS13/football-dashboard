@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+config.py
+# Never commit your API key
+api_key.txt
